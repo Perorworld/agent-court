@@ -54,7 +54,7 @@ One command for the whole flow: `npm run demo`.
 
 ## Trust boundary (say this to the user)
 - The court key is a relayer: it signs what GenLayer decided. With quorum 2 of 3, the court plus one party can settle without the other.
-- Settlement reads accepted GenLayer state; wait for finality on production networks.
+- Settlement reads FINALIZED GenLayer state only and verifies finalized, successful execution of the settle transaction; if the ruling is not finalized yet it refuses and nothing is settled.
 - The deposit is the most any depositor can lose.
 
 ## Errors
